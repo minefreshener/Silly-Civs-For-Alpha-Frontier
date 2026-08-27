@@ -71,7 +71,8 @@
 		"requiredBuilding": "Stock Exchange",
 		"requiredTech": "Cryptocurrency",
 		"uniques": [
-			"Sherwood Subsidiary",
+			//"Sherwood Subsidiary",
+			"Megacorp HQ", //required for all Megacorp HQs
       "Military",
 			"Unavailable <if [Megacorp HQ] is constructed>",
       "New [Mercenary] units start with [15] XP [in all cities]",
